@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rifle Trajectory Table — Guns and Shooting Online</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <a class="site-title" href="index.html">Guns &amp; Shooting Online</a>
+      <div class="site-tagline">"The Definitive Firearms Site" — Founded 1997</div>
+    </div>
+    <form class="header-search" action="#" role="search">
+      <input type="search" placeholder="Search all articles…" aria-label="Search">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+</header>
+
+<nav class="site-nav" aria-label="Site sections">
+  <div class="nav-inner">
+    <a href="index.html">Home</a>
+    <a href="#">Rifles</a>
+    <a href="#">Handguns</a>
+    <a href="#">Shotguns</a>
+    <a href="#">Rimfire</a>
+    <a href="#">Reloading</a>
+    <a href="rifle-trajectory-table.html" class="active">Tables &amp; Charts</a>
+    <a href="#">Hunting</a>
+    <a href="#">Collector's Corner</a>
+    <a href="#">Optics</a>
+    <a href="#">New Articles</a>
+  </div>
+</nav>
+
+<div class="page-wrap">
+
+  <div class="breadcrumb">
+    <a href="index.html">Home</a><span>›</span>
+    <a href="#">Rifles</a><span>›</span>
+    Rifle Trajectory Table
+  </div>
+
+  <div class="article-layout">
+
+    <main class="article-main">
+      <h1>Rifle Trajectory Table</h1>
+      <p class="byline">By Chuck Hawks &nbsp;·&nbsp; Copyright 2002, 2016</p>
+
+      <p>In order to hit a distant target a rifle must be correctly sighted-in, and to accomplish
+      that the shooter must have some working knowledge of the bullet's trajectory. Sighting-in a
+      hunting rifle to hit a certain number of inches high at 100 yards maximizes the point blank
+      range of the rifle and cartridge and is superior to zeroing at a fixed distance like 200 yards.</p>
+
+      <p>The table below is designed to serve as a starting point from which a shooter can work.
+      Used as such it can save a lot of trial and error experimentation. The trajectories were
+      calculated for a maximum bullet rise of <strong>1.5 inches</strong> above the line of sight
+      for all small game and varmint loads, and <strong>3 inches</strong> for all big game loads.</p>
+
+      <p>All trajectories were calculated for a rifle with a low mounted telescopic sight whose
+      line of sight is <strong>1.5 inches above the bore axis</strong>. All trajectory figures are
+      rounded off to one decimal place, calculated for 60°F and 1,000 ft altitude.</p>
+
+      <div class="note">
+        <strong>Abbreviations:</strong> Wb = bullet weight (grains) · MV = Muzzle Velocity (fps) ·
+        BC = Ballistic Coefficient · MRT = Mid-Range Trajectory · MPBR = Maximum Point Blank Range ·
+        BT = Ballistic Tip · FP = Flat Point · HP = Hollow Point · RN = Round Nose · Sp = Spitzer ·
+        SP = Spire Point
+      </div>
+
+      <div class="table-controls">
+        <input type="search" id="tableSearch" placeholder="Filter by cartridge name…" aria-label="Filter table">
+        <span id="rowCount"></span>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data" id="trajTable" aria-label="Rifle Trajectory Data">
+          <thead>
+            <tr>
+              <th data-col="0">Cartridge (Wb @ MV)<span class="sort-icon"></span></th>
+              <th data-col="1">BC<span class="sort-icon"></span></th>
+              <th data-col="2">100 yds<span class="sort-icon"></span></th>
+              <th data-col="3">200 yds<span class="sort-icon"></span></th>
+              <th data-col="4">MRT @ yds<span class="sort-icon"></span></th>
+              <th data-col="5">MPBR (yds)<span class="sort-icon"></span></th>
+            </tr>
+          </thead>
+          <tbody id="tableBody">
+            <tr><td>.17 HMR (17 SP at 2550)</td><td>.123</td><td>+1.5"</td><td>-5.5"</td><td>1.5"@100</td><td>165</td></tr>
+            <tr><td>.17 Mach IV (20 V-MAX at 4000)</td><td>.185</td><td>+1.2"</td><td>+0.8"</td><td>1.5"@140</td><td>260</td></tr>
+            <tr><td>.17 Rem. (20 V-MAX at 4200)</td><td>.185</td><td>+1.1"</td><td>+1.0"</td><td>1.5"@150</td><td>275</td></tr>
+            <tr><td>.204 Ruger (33 BT at 4225)</td><td>.185</td><td>+1.1"</td><td>+1.0"</td><td>1.5"@150</td><td>275</td></tr>
+            <tr><td>.218 Bee (45 SP at 2800)</td><td>.202</td><td>+1.6"</td><td>-1.5"</td><td>1.5"@125</td><td>200</td></tr>
+            <tr><td>.219 Zipper (60 SP at 3200)</td><td>.264</td><td>+1.4"</td><td>+/- 0"</td><td>1.5"@120</td><td>230</td></tr>
+            <tr><td>.22 LR (40 HP at 1255)</td><td>.100</td><td>-3.0"</td><td>-40.9"</td><td>1.5"@45</td><td>90</td></tr>
+            <tr><td>.22 WMR (40 HP at 1910)</td><td>.100</td><td>+0.5"</td><td>-19.0"</td><td>1.5"@65</td><td>123</td></tr>
+            <tr><td>.22 Hornet (45 Sp at 2690)</td><td>.191</td><td>+1.5"</td><td>-2.5"</td><td>1.5"@100</td><td>188</td></tr>
+            <tr><td>.22 K-Hornet (45 SP at 2800)</td><td>.202</td><td>+1.6"</td><td>-1.5"</td><td>1.5"@125</td><td>200</td></tr>
+            <tr><td>.221 Fireball (50 BT at 2995)</td><td>.238</td><td>+1.4"</td><td>-0.7"</td><td>1.5"@116</td><td>214</td></tr>
+            <tr><td>.22 PPC (50 Sp at 3200)</td><td>.254</td><td>+1.4"</td><td>+/- 0"</td><td>1.5"@125</td><td>230</td></tr>
+            <tr><td>.222 Rem. (50 Sp at 3140)</td><td>.220</td><td>+1.4"</td><td>-0.4"</td><td>1.5"@118</td><td>222</td></tr>
+            <tr><td>.223 Rem. (45 Sp at 3550)</td><td>.167</td><td>+1.4"</td><td>+0.2"</td><td>1.5"@130</td><td>235</td></tr>
+            <tr><td>.223 Rem. (55 SP at 3240)</td><td>.235</td><td>+1.4"</td><td>+/- 0"</td><td>1.5"@120</td><td>230</td></tr>
+            <tr><td>.222 Rem. Mag. (55 SP at 3240)</td><td>.235</td><td>+1.4"</td><td>+/- 0"</td><td>1.5"@120</td><td>230</td></tr>
+            <tr><td>5.6x50 Mag. (60 SP at 3200)</td><td>.264</td><td>+1.4"</td><td>+/- 0"</td><td>1.5"@120</td><td>230</td></tr>
+            <tr><td>.225 Win. (55 SP at 3500)</td><td>.235</td><td>+1.4"</td><td>+0.5"</td><td>1.5"@130</td><td>245</td></tr>
+            <tr><td>.224 Wby. (55 SP at 3600)</td><td>.235</td><td>+1.3"</td><td>+0.6"</td><td>1.5"@135</td><td>254</td></tr>
+            <tr><td>.22-250 Rem. (50 V-MAX at 3700)</td><td>.242</td><td>+1.3"</td><td>+0.8"</td><td>1.5"@140</td><td>260</td></tr>
+            <tr><td>.22-250 Rem. (55 SP at 3600)</td><td>.235</td><td>+1.3"</td><td>+0.6"</td><td>1.5"@135</td><td>254</td></tr>
+            <tr><td>.220 Swift (50 V-MAX at 3800)</td><td>.242</td><td>+1.2"</td><td>+0.8"</td><td>1.5"@140</td><td>265</td></tr>
+            <tr><td>.220 Swift (55 SP at 3800)</td><td>.235</td><td>+1.2"</td><td>+0.9"</td><td>1.5"@140</td><td>264</td></tr>
+            <tr><td>.243 Win. (80 Sp at 3350)</td><td>.255</td><td>+1.3"</td><td>+0.2"</td><td>1.5"@125</td><td>237</td></tr>
+            <tr><td>.243 Win. (95 BT at 3100)</td><td>.379</td><td>+2.5"</td><td>+2.3"</td><td>3"@150</td><td>300</td></tr>
+            <tr><td>.243 Win. (100 Sp at 2960)</td><td>.351</td><td>+2.6"</td><td>+1.9"</td><td>3"@140</td><td>283</td></tr>
+            <tr><td>6mm Rem. (100 Sp at 3100)</td><td>.351</td><td>+2.5"</td><td>+2.2"</td><td>3"@150</td><td>296</td></tr>
+            <tr><td>.240 Wby. Mag. (100 Sp at 3400)</td><td>.351</td><td>+2.4"</td><td>+2.6"</td><td>3"@160</td><td>322</td></tr>
+            <tr><td>.257 Roberts (100 Sp at 3000)</td><td>.336</td><td>+2.6"</td><td>+2.0"</td><td>3"@150</td><td>286</td></tr>
+            <tr><td>.257 Roberts (120 Sp at 2780)</td><td>.391</td><td>+2.7"</td><td>+1.6"</td><td>3"@125</td><td>271</td></tr>
+            <tr><td>.25-06 Rem. (100 Sp at 3210)</td><td>.336</td><td>+2.5"</td><td>+2.4"</td><td>3"@150</td><td>305</td></tr>
+            <tr><td>.25-06 Rem. (120 Sp at 2990)</td><td>.391</td><td>+2.5"</td><td>+2.0"</td><td>3"@145</td><td>291</td></tr>
+            <tr><td>.257 Wby. Mag. (100 Sp at 3600)</td><td>.336</td><td>+2.2"</td><td>+2.8"</td><td>3"@175</td><td>337</td></tr>
+            <tr><td>6.5x55 (140 Sp at 2645)</td><td>.435</td><td>+2.7"</td><td>+1.2"</td><td>3"@125</td><td>260</td></tr>
+            <tr><td>.260 Rem. (140 Sp at 2750)</td><td>.435</td><td>+2.7"</td><td>+1.6"</td><td>3"@125</td><td>271</td></tr>
+            <tr><td>6.5mm Rem. Mag. (140 PSP at 2900)</td><td>.435</td><td>+2.6"</td><td>+2.0"</td><td>3"@140</td><td>286</td></tr>
+            <tr><td>.264 Win. Mag. (140 Sp at 3100)</td><td>.435</td><td>+2.5"</td><td>+2.3"</td><td>3"@150</td><td>303</td></tr>
+            <tr><td>.270 Win. (130 Sp at 3140)</td><td>.416</td><td>+2.5"</td><td>+2.4"</td><td>3"@150</td><td>305</td></tr>
+            <tr><td>.270 Win. (150 Sp at 2900)</td><td>.481</td><td>+2.6"</td><td>+2.0"</td><td>3"@138</td><td>287</td></tr>
+            <tr><td>.270 WSM (150 Sp at 3150)</td><td>.481</td><td>+2.5"</td><td>+2.4"</td><td>3"@150</td><td>311</td></tr>
+            <tr><td>.270 Wby. Mag. (150 Sp at 3245)</td><td>.481</td><td>+2.4"</td><td>+2.6"</td><td>3"@160</td><td>320</td></tr>
+            <tr><td>7x57 (140 BT at 2660)</td><td>.485</td><td>+2.7"</td><td>+1.3"</td><td>3"@125</td><td>264</td></tr>
+            <tr><td>7mm-08 Rem. (140 BT at 2860)</td><td>.485</td><td>+2.6"</td><td>+1.9"</td><td>3"@140</td><td>285</td></tr>
+            <tr><td>.280 Rem. (140 BT at 3000)</td><td>.485</td><td>+2.6"</td><td>+2.2"</td><td>3"@150</td><td>298</td></tr>
+            <tr><td>7mm WSM (150 Sp at 3200)</td><td>.456</td><td>+2.4"</td><td>+2.5"</td><td>3"@150</td><td>314</td></tr>
+            <tr><td>7mm Rem. Mag. (140 BT at 3150)</td><td>.485</td><td>+2.5"</td><td>+2.4"</td><td>3"@150</td><td>310</td></tr>
+            <tr><td>7mm Rem. Mag. (160 Sp at 2950)</td><td>.475</td><td>+2.6"</td><td>+2.1"</td><td>3"@140</td><td>292</td></tr>
+            <tr><td>7mm Wby. Mag. (160 Sp at 3200)</td><td>.475</td><td>+2.4"</td><td>+2.5"</td><td>3"@150</td><td>314</td></tr>
+            <tr><td>.30 Carbine (110 RN at 1990)</td><td>.144</td><td>+2.8"</td><td>-8.2"</td><td>3"@85</td><td>171</td></tr>
+            <tr><td>.30-30 Win. (150 FP at 2390)</td><td>.268</td><td>+2.9"</td><td>-0.6"</td><td>3"@110</td><td>225</td></tr>
+            <tr><td>.30-30 Win. (170 FP at 2200)</td><td>.304</td><td>+2.9"</td><td>-1.8"</td><td>3"@105</td><td>211</td></tr>
+            <tr><td>.308 Win. (150 BT at 2800)</td><td>.435</td><td>+2.7"</td><td>+1.7"</td><td>3"@135</td><td>275</td></tr>
+            <tr><td>.308 Win. (165 Sp at 2700)</td><td>.410</td><td>+2.7"</td><td>+1.3"</td><td>3"@130</td><td>264</td></tr>
+            <tr><td>.308 Win. (180 Sp at 2610)</td><td>.483</td><td>+2.8"</td><td>+1.2"</td><td>3"@125</td><td>259</td></tr>
+            <tr><td>.30-06 (150 BT at 2910)</td><td>.435</td><td>+2.6"</td><td>+2.0"</td><td>3"@145</td><td>287</td></tr>
+            <tr><td>.30-06 (165 Sp at 2800)</td><td>.410</td><td>+2.7"</td><td>+1.7"</td><td>3"@135</td><td>273</td></tr>
+            <tr><td>.30-06 (180 Sp at 2700)</td><td>.483</td><td>+2.7"</td><td>+1.5"</td><td>3"@125</td><td>269</td></tr>
+            <tr><td>.300 WSM (150 BT at 3300)</td><td>.435</td><td>+2.4"</td><td>+2.6"</td><td>3"@150</td><td>321</td></tr>
+            <tr><td>.300 WSM (180 Sp at 2970)</td><td>.483</td><td>+2.6"</td><td>+2.2"</td><td>3"@150</td><td>294</td></tr>
+            <tr><td>.300 Win. Mag. (150 BT at 3300)</td><td>.435</td><td>+2.4"</td><td>+2.6"</td><td>3"@150</td><td>321</td></tr>
+            <tr><td>.300 Win. Mag. (180 Sp at 3070)</td><td>.483</td><td>+2.5"</td><td>+2.3"</td><td>3"@150</td><td>303</td></tr>
+            <tr><td>.300 Wby. Mag. (180 Sp at 3250)</td><td>.483</td><td>+2.4"</td><td>+2.6"</td><td>3"@155</td><td>320</td></tr>
+            <tr><td>7.62x39 (123 Sp at 2365)</td><td>.292</td><td>+2.9"</td><td>-0.5"</td><td>3"@110</td><td>225</td></tr>
+            <tr><td>.303 British (150 Sp at 2723)</td><td>.411</td><td>+2.8"</td><td>+1.5"</td><td>3"@130</td><td>267</td></tr>
+            <tr><td>8x57JS (200 Sp at 2650)</td><td>.426</td><td>+2.8"</td><td>+1.2"</td><td>3"@125</td><td>260</td></tr>
+            <tr><td>.338 Win. Mag. (200 BT at 2960)</td><td>.414</td><td>+2.6"</td><td>+2.1"</td><td>3"@150</td><td>289</td></tr>
+            <tr><td>.338 Win. Mag. (250 Sp at 2700)</td><td>.473</td><td>+2.7"</td><td>+1.4"</td><td>3"@126</td><td>268</td></tr>
+            <tr><td>.338 Lapua Mag. (225 Sp at 3000)</td><td>.454</td><td>+2.6"</td><td>+2.2"</td><td>3"@150</td><td>296</td></tr>
+            <tr><td>.35 Rem. (200 RN at 2080)</td><td>.180</td><td>+2.9"</td><td>-5.1"</td><td>3"@93</td><td>186</td></tr>
+            <tr><td>.35 Whelen (200 Sp at 2700)</td><td>.295</td><td>+2.8"</td><td>+1.0"</td><td>3"@125</td><td>254</td></tr>
+            <tr><td>9.3x62 (270 SSp at 2550)</td><td>.361</td><td>+2.8"</td><td>+0.7"</td><td>3"@125</td><td>247</td></tr>
+            <tr><td>.375 H&amp;H Mag. (270 SP at 2690)</td><td>.380</td><td>+2.7"</td><td>+1.3"</td><td>3"@130</td><td>260</td></tr>
+            <tr><td>.375 H&amp;H Mag. (300 Sp at 2550)</td><td>.398</td><td>+2.8"</td><td>+0.8"</td><td>3"@125</td><td>250</td></tr>
+            <tr><td>.45-70 (300 HP at 1800)</td><td>.197</td><td>+2.7"</td><td>-9.2"</td><td>3"@85</td><td>166</td></tr>
+            <tr><td>.45-70 (405 FP at 1330)</td><td>.214</td><td>+1.3"</td><td>-22.9"</td><td>3"@65</td><td>131</td></tr>
+            <tr><td>.458 Win. Mag. (500 RN at 2100)</td><td>.295</td><td>+3.0"</td><td>-2.9"</td><td>3"@100</td><td>200</td></tr>
+            <tr><td>.50 BMG (750 Sp at 2700)</td><td>1.07</td><td>+2.6"</td><td>+1.8"</td><td>3"@135</td><td>281</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+    </main>
+
+    <aside class="sidebar">
+      <div class="sidebar-box">
+        <h3>Related Articles</h3>
+        <ul>
+          <li><a href="#">Rifle Recoil Table</a></li>
+          <li><a href="#">Expanded Trajectory Table (Members)</a></li>
+          <li><a href="#">Handgun Cartridge Trajectory</a></li>
+          <li><a href="#">Maximum Point Blank Range Explained</a></li>
+          <li><a href="#">Sighting In Your Rifle</a></li>
+          <li><a href="#">Ballistic Coefficients Explained</a></li>
+        </ul>
+      </div>
+      <div class="sidebar-box">
+        <h3>Rifle Cartridges</h3>
+        <ul>
+          <li><a href="#">.223 Remington</a></li>
+          <li><a href="#">.243 Winchester</a></li>
+          <li><a href="#">.270 Winchester</a></li>
+          <li><a href="#">.308 Winchester</a></li>
+          <li><a href="#">.30-06 Springfield</a></li>
+          <li><a href="#">.300 Win. Magnum</a></li>
+          <li><a href="#">7mm Rem. Magnum</a></li>
+          <li><a href="#">View all rifle cartridges →</a></li>
+        </ul>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<footer class="site-footer">
+  <p>Copyright 1997–2025 by Randy Wakeman. All rights reserved. &nbsp;|&nbsp;
+     <a href="#">Contact</a> &nbsp;|&nbsp; <a href="#">About</a> &nbsp;|&nbsp; <a href="#">Advertise</a></p>
+  <p style="margin-top:.4rem; font-size:.8rem; opacity:.7;">
+    Design concept by Jesse Wheeler — <em>content and copyright remain with Guns &amp; Shooting Online.</em>
+  </p>
+</footer>
+
+<script>
+(function () {
+  const tbody = document.getElementById('tableBody');
+  const search = document.getElementById('tableSearch');
+  const count = document.getElementById('rowCount');
+  const headers = document.querySelectorAll('#trajTable th[data-col]');
+  const allRows = Array.from(tbody.querySelectorAll('tr'));
+  let sortCol = -1, sortAsc = true;
+
+  function cellVal(row, col) {
+    return row.cells[col] ? row.cells[col].textContent.trim() : '';
+  }
+
+  function numVal(str) {
+    const m = str.match(/[+-]?[\d.]+/);
+    return m ? parseFloat(m[0]) : NaN;
+  }
+
+  function render() {
+    const q = search.value.toLowerCase();
+    let visible = allRows.filter(r => !q || cellVal(r, 0).toLowerCase().includes(q));
+
+    if (sortCol >= 0) {
+      visible.sort((a, b) => {
+        let av = cellVal(a, sortCol), bv = cellVal(b, sortCol);
+        const an = numVal(av), bn = numVal(bv);
+        let cmp = (!isNaN(an) && !isNaN(bn)) ? an - bn : av.localeCompare(bv);
+        return sortAsc ? cmp : -cmp;
+      });
+    }
+
+    const q2 = q ? new RegExp(`(${q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')})`, 'gi') : null;
+    tbody.innerHTML = '';
+    visible.forEach(r => {
+      const clone = r.cloneNode(true);
+      if (q2) {
+        const td = clone.cells[0];
+        td.innerHTML = td.textContent.replace(q2, '<mark>$1</mark>');
+      }
+      tbody.appendChild(clone);
+    });
+
+    count.textContent = `${visible.length} of ${allRows.length} cartridges`;
+  }
+
+  headers.forEach(th => {
+    th.addEventListener('click', () => {
+      const col = parseInt(th.dataset.col);
+      if (sortCol === col) sortAsc = !sortAsc;
+      else { sortCol = col; sortAsc = true; }
+      headers.forEach(h => h.classList.remove('sorted-asc', 'sorted-desc'));
+      th.classList.add(sortAsc ? 'sorted-asc' : 'sorted-desc');
+      render();
+    });
+  });
+
+  search.addEventListener('input', () => {
+    headers.forEach(h => h.classList.remove('sorted-asc', 'sorted-desc'));
+    sortCol = -1;
+    render();
+  });
+
+  render();
+})();
+</script>
+
+</body>
+</html>
